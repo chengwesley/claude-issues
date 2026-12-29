@@ -346,7 +346,7 @@ closed: ""
 
 ## 注意事項
 
-- 所有 Issue 資料存在 `~/.claude/issues/`，不在 kdan-skills repo 內
+- 所有 Issue 資料存在 `~/.claude/issues/`，不在 wesley-skills repo 內
 - Issue 檔名只使用 ASCII 字元（英文 slug）
 - ID 為全域遞增，不分專案
 - v1 為單人使用，不支援 assign 或 priority
